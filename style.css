@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: purple;
+    color: white;
+}
+
+.slot {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.reel {
+    font-size: 60px;
+    background: #222;
+    padding: 20px;
+    margin: 5px;
+    width: 80px;
+    border-radius: 10px;
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+#resultado {
+    margin-top: 20px;
+    font-size: 20px;
+}
